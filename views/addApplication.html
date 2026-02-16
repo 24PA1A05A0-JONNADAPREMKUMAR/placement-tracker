@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Application</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <div class="card">
+    <h1>Add Job Application</h1>
+
+    <form onsubmit="addApplication(event)">
+      <input id="company" placeholder="Company" required>
+      <input id="role" placeholder="Role" required>
+
+      <select id="status">
+        <option>Applied</option>
+        <option>Interview</option>
+        <option>Rejected</option>
+        <option>Offer</option>
+      </select>
+
+      <input id="date" type="date">
+      <textarea id="notes" placeholder="Notes"></textarea>
+      <button>Add Application</button>
+    </form>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

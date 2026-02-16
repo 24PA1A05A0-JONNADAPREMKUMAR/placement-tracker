@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <div class="dashboard">
+    <div style="display:flex; justify-content:space-between; margin-bottom:20px;">
+       <h2>Placement Tracker</h2>
+       <button onclick="logout()">Logout</button>
+    </div>
+
+    <h1>Placement Dashboard</h1>
+
+    <div class="stats">
+      <div class="stat">Total<br><h2 id="total">0</h2></div>
+      <div class="stat">Interviews<br><h2 id="interview">0</h2></div>
+      <div class="stat">Rejected<br><h2 id="rejected">0</h2></div>
+      <div class="stat">Offers<br><h2 id="offer">0</h2></div>
+    </div>
+
+    <br>
+    <a href="/addApplication.html"><button>Add Application</button></a>
+  </div>
+
+  <script src="/js/main.js"></script>
+  <script>
+    checkAuth();
+    loadStats();
+  </script>
+</body>
+</html>
